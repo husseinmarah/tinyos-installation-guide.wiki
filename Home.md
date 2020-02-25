@@ -14,7 +14,10 @@ Welcome to the InstallingTinyOS wiki!
 4. Start Cygwin.
 5. Type cd .. to change the current directory to the home directory. Now you have to see a command prompt like this: `“Username@Username-PC” /home`
 6. Install all rpm files by using the following command: `rpm -ivh --ignoreos *.rpm`
-7. After finishing the installation, repeat the command to ensure that the installation has succeeded. You have to see the following output:
+7. After finishing the installation, repeat the command to ensure that the installation has succeeded. You have to see the following output: 
+
+![snip_20200225140959](https://user-images.githubusercontent.com/10763642/75243234-8f7c5a80-57da-11ea-964e-22a112f26c6d.png)
+
 
 ## Setting Environment Variables
 1. We must set some environment variables in windows and Cygwin. 
