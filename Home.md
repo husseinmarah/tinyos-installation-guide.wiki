@@ -12,7 +12,7 @@ Welcome to the InstallingTinyOS wiki!
 * Finish installation.
 3. Copy AVR files, nesC and TinyOS rpm(s) files from «TinyOS Packages» folder in the Repository to your local path `c:\cygwin\home\`
 4. Start Cygwin.
-5. Type cd .. to change the current directory to the home directory. Now you have to see a command prompt like this: `“Username@Username-PC” /home`
+5. Type `cd .. `to change the current directory to the home directory. Now you have to see a command prompt like this: `“Username@Username-PC” /home`
 6. Install all rpm files by using the following command: `rpm -ivh --ignoreos *.rpm`
 7. After finishing the installation, repeat the command to ensure that the installation has succeeded. You have to see the following output: 
 
