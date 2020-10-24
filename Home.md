@@ -42,5 +42,5 @@ Control Panel > System > Advanced system setting > Environment Variables > New
 Now you have to copy some files to your Cygwin directory
 1. Unfortunately, TinyOS v2 is designed for JDK 1.6 and it cannot find the right path of JDK1.7 to copy the necessary files, and you should copy these files manually. 
 1. Copy the files `getenv-32.dll` and `toscomm-32.dll` from CygWinSetup folder in the repository to `C:\ProgramFiles\Java\jdk1.7.0_07\bin`
-1. Finally, you should copy `cygmpfr-4.dll` from CygWinSetup folder in the repository to `c:\cygwin\bin`
-
+1. Also don't forget to copy `cygmpfr-4.dll` from CygWinSetup folder in the repository to `c:\cygwin\bin`
+1. Finally, open the "sim.extra" file in this path: `cygwin\opt\tinyos-2.x\support\make` and change line 10 as PYTHON_VERSION=2.7 since we using Python version 2.7.
