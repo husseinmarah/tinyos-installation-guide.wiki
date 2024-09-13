@@ -1,4 +1,4 @@
-Welcome to the InstallingTinyOS wiki!
+Welcome to the Installing TinyOS wiki!
 
 ## Installation
 1. JDK 1.7:  Install jdk-7u7-windows-i586.exe
